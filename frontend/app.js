@@ -1,6 +1,6 @@
 console.log("app.js loaded");
 //const API_URL = "http://localhost:8000/news";
-const BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL = "https://news-ai-agent-zlxp.onrender.com";  //"http://127.0.0.1:8000";
 const API_URL = `${BASE_URL}/news`;
 
 let articles = [];
