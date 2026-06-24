@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI News Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>AI News Dashboard</h1>
+
+    <p>
+        Last Updated:
+        <span id="updated"></span>
+    </p>
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+    </select>
+
+    <button onclick="refreshNews()">
+        Refresh News
+    </button>
+
+    <div id="news"></div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
+
